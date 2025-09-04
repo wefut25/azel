@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container{
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2{
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    form{
+      display: flex;
+      flex-direction: column;
+    }
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"]{
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+    }
+    button{
+      padding: 10px;
+      background-color: #28a745;
+      color: #fff;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    button:hover{
+      background-color: #218838;
+    }
+    p{
+      text-align: center;
+    }
+    a{
+      color: #007bff;
+      text-decoration: none;
+    }
+    a:hover{
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container"mt-5>
+<div class="row"justify-content-center>
+ <div class="col"md-4>
+  <h2>student login</h2>
+  <form  method="post">
+    
+  <input type="email"  id="email"
+  placeholder="Enter your email" required>
+<input type="password"  id="password"
+  placeholder="Enter your password" required>
+  <input type="tel"  id="tel"
+  placeholder="Enter your phone number" required>
+  <button type="submit">Login</button>
+  <p>Forgot password? <a href="">Reset here</a></p>
+  <p>Dont have an account? <a href="">Click here</a></p>
+  </form>
+ </div> 
+</div>
+  </div>
+</body>
+</html>
+
